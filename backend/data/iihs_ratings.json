@@ -1,0 +1,62 @@
+[
+  {
+    "year": 2024,
+    "make": "Toyota",
+    "model": "RAV4",
+    "overall_rating": "Good",
+    "driver_front": "Good",
+    "passenger_front": "Good",
+    "side_impact": "Good",
+    "roof_strength": "Good",
+    "head_restraints": "Good",
+    "top_safety_pick": "TSP+"
+  },
+  {
+    "year": 2024,
+    "make": "Honda",
+    "model": "CR-V",
+    "overall_rating": "Good",
+    "driver_front": "Good",
+    "passenger_front": "Good",
+    "side_impact": "Good",
+    "roof_strength": "Good",
+    "head_restraints": "Good",
+    "top_safety_pick": "TSP+"
+  },
+  {
+    "year": 2024,
+    "make": "Mazda",
+    "model": "CX-5",
+    "overall_rating": "Good",
+    "driver_front": "Good",
+    "passenger_front": "Good",
+    "side_impact": "Good",
+    "roof_strength": "Good",
+    "head_restraints": "Good",
+    "top_safety_pick": "TSP+"
+  },
+  {
+    "year": 2024,
+    "make": "Subaru",
+    "model": "Forester",
+    "overall_rating": "Good",
+    "driver_front": "Good",
+    "passenger_front": "Good",
+    "side_impact": "Good",
+    "roof_strength": "Good",
+    "head_restraints": "Good",
+    "top_safety_pick": "TSP+"
+  },
+  {
+    "year": 2024,
+    "make": "Hyundai",
+    "model": "Tucson",
+    "overall_rating": "Good",
+    "driver_front": "Good",
+    "passenger_front": "Good",
+    "side_impact": "Good",
+    "roof_strength": "Good",
+    "head_restraints": "Good",
+    "top_safety_pick": "TSP+"
+  }
+]
