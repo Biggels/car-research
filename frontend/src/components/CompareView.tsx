@@ -51,15 +51,15 @@ export function CompareView({ vehicles }: CompareViewProps) {
             />
             <CompareRow
               label="MPG Combined"
-              values={vehicles.map(v => v.fuel_economy?.mpg_combined)}
+              values={vehicles.map(v => v.fuel_economy?.mpg_combined ?? null)}
             />
             <CompareRow
               label="MPG City"
-              values={vehicles.map(v => v.fuel_economy?.mpg_city)}
+              values={vehicles.map(v => v.fuel_economy?.mpg_city ?? null)}
             />
             <CompareRow
               label="MPG Highway"
-              values={vehicles.map(v => v.fuel_economy?.mpg_highway)}
+              values={vehicles.map(v => v.fuel_economy?.mpg_highway ?? null)}
             />
             <CompareRow
               label="NHTSA Overall"
@@ -67,15 +67,15 @@ export function CompareView({ vehicles }: CompareViewProps) {
             />
             <CompareRow
               label="IIHS Top Safety Pick"
-              values={vehicles.map(v => v.safety_iihs?.top_safety_pick)}
+              values={vehicles.map(v => v.safety_iihs?.top_safety_pick ?? null)}
             />
             <CompareRow
               label="Cargo Volume (cu ft)"
-              values={vehicles.map(v => v.dimensions?.cargo_volume)}
+              values={vehicles.map(v => v.dimensions?.cargo_volume ?? null)}
             />
             <CompareRow
               label="Cargo (seats down)"
-              values={vehicles.map(v => v.dimensions?.cargo_volume_seats_down)}
+              values={vehicles.map(v => v.dimensions?.cargo_volume_seats_down ?? null)}
             />
           </tbody>
         </table>
