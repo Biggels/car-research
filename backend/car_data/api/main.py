@@ -3,7 +3,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from sqlalchemy import Engine
 from sqlalchemy.orm import sessionmaker
 from car_data.db.database import get_engine
-from car_data.api.routes import vehicles
+from car_data.api.routes import vehicles, compare, stats
 from car_data.api import deps
 
 
@@ -25,6 +25,8 @@ def create_app(engine: Engine = None) -> FastAPI:
     )
 
     app.include_router(vehicles.router)
+    app.include_router(compare.router)
+    app.include_router(stats.router)
 
     return app
 
