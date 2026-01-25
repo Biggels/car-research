@@ -4,7 +4,8 @@ import { VehicleTable } from '@/components/VehicleTable';
 import { FilterPanel } from '@/components/FilterPanel';
 import { CompareView } from '@/components/CompareView';
 import { Charts } from '@/components/Charts';
-import { getVehicles, getFilterRanges, compareVehicles, getDistributions } from '@/lib/api';
+import { VehicleDetailModal } from '@/components/VehicleDetailModal';
+import { getVehicles, getVehicle, getFilterRanges, compareVehicles, getDistributions } from '@/lib/api';
 import type { VehicleSummary, VehicleDetail, FilterRanges, VehicleFilters, Distributions } from '@/lib/types';
 
 function App() {
@@ -16,6 +17,16 @@ function App() {
   const [distributions, setDistributions] = useState<Distributions | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
+  const [viewingVehicle, setViewingVehicle] = useState<VehicleDetail | null>(null);
+
+  async function handleVehicleClick(id: number) {
+    try {
+      const vehicle = await getVehicle(id);
+      setViewingVehicle(vehicle);
+    } catch (e) {
+      console.error('Failed to load vehicle details', e);
+    }
+  }
 
   // Load initial data
   useEffect(() => {
@@ -119,7 +130,7 @@ function App() {
               vehicles={vehicles}
               selectedIds={selectedIds}
               onSelectionChange={setSelectedIds}
-              onVehicleClick={(id) => console.log('View vehicle', id)}
+              onVehicleClick={handleVehicleClick}
             />
           </TabsContent>
 
@@ -132,6 +143,11 @@ function App() {
           </TabsContent>
         </Tabs>
       </main>
+
+      <VehicleDetailModal
+        vehicle={viewingVehicle}
+        onClose={() => setViewingVehicle(null)}
+      />
     </div>
   );
 }

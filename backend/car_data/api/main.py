@@ -24,8 +24,9 @@ def create_app(engine: Engine = None) -> FastAPI:
         allow_headers=["*"],
     )
 
-    app.include_router(vehicles.router)
+    # compare must come before vehicles because /vehicles/{id} would match /vehicles/compare
     app.include_router(compare.router)
+    app.include_router(vehicles.router)
     app.include_router(stats.router)
 
     return app

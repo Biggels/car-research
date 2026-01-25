@@ -1,0 +1,28 @@
+{
+  "name": "car-research",
+  "version": "1.0.0",
+  "description": "A tool to collect, store, and explore comprehensive car data for evaluating purchase options. Focuses on new compact SUVs and hatchbacks (2023-2025) across ICE, hybrid, and EV powertrains.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Biggels/car-research.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Biggels/car-research/issues"
+  },
+  "homepage": "https://github.com/Biggels/car-research#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.58.0",
+    "playwright": "^1.58.0"
+  }
+}

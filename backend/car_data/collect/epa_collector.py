@@ -32,6 +32,22 @@ class EPACollector:
         # Default to suv for our focused dataset
         return "suv"
 
+    async def collect_vehicle_fuzzy(self, year: int, make: str, model_pattern: str) -> int:
+        """Collect all trims for vehicles matching a model pattern."""
+        all_models = await self.client.get_models(year, make)
+        # Find models that contain the pattern (case-insensitive)
+        pattern_lower = model_pattern.lower().replace("-", "").replace(" ", "")
+        matching_models = [
+            m for m in all_models
+            if pattern_lower in m.lower().replace("-", "").replace(" ", "")
+        ]
+
+        total = 0
+        for model in matching_models:
+            count = await self.collect_vehicle(year, make, model)
+            total += count
+        return total
+
     async def collect_vehicle(self, year: int, make: str, model: str, limit: int | None = None) -> int:
         """Collect all trims for a specific vehicle."""
         options = await self.client.get_vehicle_options(year, make, model)

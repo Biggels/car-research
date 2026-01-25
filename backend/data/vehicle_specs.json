@@ -1,0 +1,314 @@
+[
+  {
+    "year": 2024, "make": "Toyota", "model": "RAV4",
+    "length": 180.9, "width": 73.0, "height": 67.0, "wheelbase": 105.9,
+    "curb_weight": 3615, "cargo_volume": 37.6, "cargo_volume_seats_down": 69.8,
+    "passenger_volume": 98.9, "ground_clearance": 8.4
+  },
+  {
+    "year": 2025, "make": "Toyota", "model": "RAV4",
+    "length": 180.9, "width": 73.0, "height": 67.0, "wheelbase": 105.9,
+    "curb_weight": 3615, "cargo_volume": 37.6, "cargo_volume_seats_down": 69.8,
+    "passenger_volume": 98.9, "ground_clearance": 8.4
+  },
+  {
+    "year": 2024, "make": "Honda", "model": "CR-V",
+    "length": 184.8, "width": 73.0, "height": 67.5, "wheelbase": 106.3,
+    "curb_weight": 3455, "cargo_volume": 36.3, "cargo_volume_seats_down": 76.5,
+    "passenger_volume": 105.0, "ground_clearance": 7.8
+  },
+  {
+    "year": 2025, "make": "Honda", "model": "CR-V",
+    "length": 184.8, "width": 73.0, "height": 67.5, "wheelbase": 106.3,
+    "curb_weight": 3455, "cargo_volume": 36.3, "cargo_volume_seats_down": 76.5,
+    "passenger_volume": 105.0, "ground_clearance": 7.8
+  },
+  {
+    "year": 2024, "make": "Mazda", "model": "CX-5",
+    "length": 179.1, "width": 72.5, "height": 66.2, "wheelbase": 106.2,
+    "curb_weight": 3597, "cargo_volume": 30.9, "cargo_volume_seats_down": 59.3,
+    "passenger_volume": 99.6, "ground_clearance": 7.5
+  },
+  {
+    "year": 2025, "make": "Mazda", "model": "CX-5",
+    "length": 179.1, "width": 72.5, "height": 66.2, "wheelbase": 106.2,
+    "curb_weight": 3597, "cargo_volume": 30.9, "cargo_volume_seats_down": 59.3,
+    "passenger_volume": 99.6, "ground_clearance": 7.5
+  },
+  {
+    "year": 2024, "make": "Mazda", "model": "CX-30",
+    "length": 173.0, "width": 70.7, "height": 60.6, "wheelbase": 104.5,
+    "curb_weight": 3232, "cargo_volume": 20.2, "cargo_volume_seats_down": 45.2,
+    "passenger_volume": 92.3, "ground_clearance": 6.9
+  },
+  {
+    "year": 2025, "make": "Mazda", "model": "CX-30",
+    "length": 173.0, "width": 70.7, "height": 60.6, "wheelbase": 104.5,
+    "curb_weight": 3232, "cargo_volume": 20.2, "cargo_volume_seats_down": 45.2,
+    "passenger_volume": 92.3, "ground_clearance": 6.9
+  },
+  {
+    "year": 2024, "make": "Subaru", "model": "Forester",
+    "length": 182.7, "width": 71.5, "height": 68.1, "wheelbase": 105.1,
+    "curb_weight": 3549, "cargo_volume": 28.9, "cargo_volume_seats_down": 74.2,
+    "passenger_volume": 111.9, "ground_clearance": 8.7
+  },
+  {
+    "year": 2025, "make": "Subaru", "model": "Forester",
+    "length": 182.7, "width": 71.5, "height": 68.1, "wheelbase": 105.1,
+    "curb_weight": 3549, "cargo_volume": 28.9, "cargo_volume_seats_down": 74.2,
+    "passenger_volume": 111.9, "ground_clearance": 8.7
+  },
+  {
+    "year": 2024, "make": "Subaru", "model": "Crosstrek",
+    "length": 176.4, "width": 70.9, "height": 63.0, "wheelbase": 104.9,
+    "curb_weight": 3298, "cargo_volume": 22.0, "cargo_volume_seats_down": 55.0,
+    "passenger_volume": 100.0, "ground_clearance": 8.7
+  },
+  {
+    "year": 2025, "make": "Subaru", "model": "Crosstrek",
+    "length": 176.4, "width": 70.9, "height": 63.0, "wheelbase": 104.9,
+    "curb_weight": 3298, "cargo_volume": 22.0, "cargo_volume_seats_down": 55.0,
+    "passenger_volume": 100.0, "ground_clearance": 8.7
+  },
+  {
+    "year": 2024, "make": "Hyundai", "model": "Tucson",
+    "length": 182.3, "width": 73.4, "height": 66.1, "wheelbase": 108.5,
+    "curb_weight": 3558, "cargo_volume": 38.7, "cargo_volume_seats_down": 80.3,
+    "passenger_volume": 108.2, "ground_clearance": 8.3
+  },
+  {
+    "year": 2025, "make": "Hyundai", "model": "Tucson",
+    "length": 182.3, "width": 73.4, "height": 66.1, "wheelbase": 108.5,
+    "curb_weight": 3558, "cargo_volume": 38.7, "cargo_volume_seats_down": 80.3,
+    "passenger_volume": 108.2, "ground_clearance": 8.3
+  },
+  {
+    "year": 2024, "make": "Hyundai", "model": "Kona",
+    "length": 171.9, "width": 71.9, "height": 60.8, "wheelbase": 104.3,
+    "curb_weight": 3208, "cargo_volume": 27.2, "cargo_volume_seats_down": 63.0,
+    "passenger_volume": 97.4, "ground_clearance": 6.3
+  },
+  {
+    "year": 2025, "make": "Hyundai", "model": "Kona",
+    "length": 171.9, "width": 71.9, "height": 60.8, "wheelbase": 104.3,
+    "curb_weight": 3208, "cargo_volume": 27.2, "cargo_volume_seats_down": 63.0,
+    "passenger_volume": 97.4, "ground_clearance": 6.3
+  },
+  {
+    "year": 2024, "make": "Kia", "model": "Sportage",
+    "length": 183.5, "width": 73.4, "height": 66.1, "wheelbase": 108.5,
+    "curb_weight": 3658, "cargo_volume": 39.5, "cargo_volume_seats_down": 74.1,
+    "passenger_volume": 108.0, "ground_clearance": 8.3
+  },
+  {
+    "year": 2025, "make": "Kia", "model": "Sportage",
+    "length": 183.5, "width": 73.4, "height": 66.1, "wheelbase": 108.5,
+    "curb_weight": 3658, "cargo_volume": 39.5, "cargo_volume_seats_down": 74.1,
+    "passenger_volume": 108.0, "ground_clearance": 8.3
+  },
+  {
+    "year": 2024, "make": "Kia", "model": "Seltos",
+    "length": 172.6, "width": 70.9, "height": 64.4, "wheelbase": 103.5,
+    "curb_weight": 3274, "cargo_volume": 26.6, "cargo_volume_seats_down": 62.8,
+    "passenger_volume": 99.6, "ground_clearance": 7.2
+  },
+  {
+    "year": 2025, "make": "Kia", "model": "Seltos",
+    "length": 172.6, "width": 70.9, "height": 64.4, "wheelbase": 103.5,
+    "curb_weight": 3274, "cargo_volume": 26.6, "cargo_volume_seats_down": 62.8,
+    "passenger_volume": 99.6, "ground_clearance": 7.2
+  },
+  {
+    "year": 2024, "make": "Ford", "model": "Escape",
+    "length": 180.5, "width": 74.1, "height": 66.1, "wheelbase": 106.7,
+    "curb_weight": 3507, "cargo_volume": 37.5, "cargo_volume_seats_down": 65.4,
+    "passenger_volume": 98.7, "ground_clearance": 7.8
+  },
+  {
+    "year": 2025, "make": "Ford", "model": "Escape",
+    "length": 180.5, "width": 74.1, "height": 66.1, "wheelbase": 106.7,
+    "curb_weight": 3507, "cargo_volume": 37.5, "cargo_volume_seats_down": 65.4,
+    "passenger_volume": 98.7, "ground_clearance": 7.8
+  },
+  {
+    "year": 2024, "make": "Ford", "model": "Bronco Sport",
+    "length": 172.7, "width": 74.3, "height": 70.2, "wheelbase": 105.1,
+    "curb_weight": 3553, "cargo_volume": 32.5, "cargo_volume_seats_down": 65.2,
+    "passenger_volume": 99.2, "ground_clearance": 7.9
+  },
+  {
+    "year": 2025, "make": "Ford", "model": "Bronco Sport",
+    "length": 172.7, "width": 74.3, "height": 70.2, "wheelbase": 105.1,
+    "curb_weight": 3553, "cargo_volume": 32.5, "cargo_volume_seats_down": 65.2,
+    "passenger_volume": 99.2, "ground_clearance": 7.9
+  },
+  {
+    "year": 2024, "make": "Chevrolet", "model": "Equinox",
+    "length": 183.1, "width": 72.6, "height": 65.4, "wheelbase": 107.3,
+    "curb_weight": 3327, "cargo_volume": 29.5, "cargo_volume_seats_down": 63.9,
+    "passenger_volume": 103.5, "ground_clearance": 7.6
+  },
+  {
+    "year": 2025, "make": "Chevrolet", "model": "Equinox",
+    "length": 183.1, "width": 72.6, "height": 65.4, "wheelbase": 107.3,
+    "curb_weight": 3327, "cargo_volume": 29.5, "cargo_volume_seats_down": 63.9,
+    "passenger_volume": 103.5, "ground_clearance": 7.6
+  },
+  {
+    "year": 2024, "make": "Chevrolet", "model": "Trax",
+    "length": 173.4, "width": 70.5, "height": 63.8, "wheelbase": 103.7,
+    "curb_weight": 2990, "cargo_volume": 26.2, "cargo_volume_seats_down": 54.4,
+    "passenger_volume": 99.0, "ground_clearance": 7.3
+  },
+  {
+    "year": 2025, "make": "Chevrolet", "model": "Trax",
+    "length": 173.4, "width": 70.5, "height": 63.8, "wheelbase": 103.7,
+    "curb_weight": 2990, "cargo_volume": 26.2, "cargo_volume_seats_down": 54.4,
+    "passenger_volume": 99.0, "ground_clearance": 7.3
+  },
+  {
+    "year": 2024, "make": "Nissan", "model": "Rogue",
+    "length": 183.0, "width": 72.4, "height": 66.5, "wheelbase": 106.5,
+    "curb_weight": 3536, "cargo_volume": 36.5, "cargo_volume_seats_down": 74.1,
+    "passenger_volume": 105.0, "ground_clearance": 8.2
+  },
+  {
+    "year": 2025, "make": "Nissan", "model": "Rogue",
+    "length": 183.0, "width": 72.4, "height": 66.5, "wheelbase": 106.5,
+    "curb_weight": 3536, "cargo_volume": 36.5, "cargo_volume_seats_down": 74.1,
+    "passenger_volume": 105.0, "ground_clearance": 8.2
+  },
+  {
+    "year": 2024, "make": "Nissan", "model": "Kicks",
+    "length": 169.1, "width": 69.3, "height": 62.4, "wheelbase": 103.1,
+    "curb_weight": 2806, "cargo_volume": 25.3, "cargo_volume_seats_down": 53.1,
+    "passenger_volume": 93.7, "ground_clearance": 7.0
+  },
+  {
+    "year": 2025, "make": "Nissan", "model": "Kicks",
+    "length": 169.1, "width": 69.3, "height": 62.4, "wheelbase": 103.1,
+    "curb_weight": 2806, "cargo_volume": 25.3, "cargo_volume_seats_down": 53.1,
+    "passenger_volume": 93.7, "ground_clearance": 7.0
+  },
+  {
+    "year": 2024, "make": "Volkswagen", "model": "Tiguan",
+    "length": 186.1, "width": 72.4, "height": 66.5, "wheelbase": 109.8,
+    "curb_weight": 3881, "cargo_volume": 33.0, "cargo_volume_seats_down": 73.5,
+    "passenger_volume": 102.0, "ground_clearance": 7.9
+  },
+  {
+    "year": 2025, "make": "Volkswagen", "model": "Tiguan",
+    "length": 186.1, "width": 72.4, "height": 66.5, "wheelbase": 109.8,
+    "curb_weight": 3881, "cargo_volume": 33.0, "cargo_volume_seats_down": 73.5,
+    "passenger_volume": 102.0, "ground_clearance": 7.9
+  },
+  {
+    "year": 2024, "make": "Volkswagen", "model": "Taos",
+    "length": 175.8, "width": 72.5, "height": 64.3, "wheelbase": 105.9,
+    "curb_weight": 3243, "cargo_volume": 27.9, "cargo_volume_seats_down": 65.9,
+    "passenger_volume": 94.5, "ground_clearance": 7.2
+  },
+  {
+    "year": 2025, "make": "Volkswagen", "model": "Taos",
+    "length": 175.8, "width": 72.5, "height": 64.3, "wheelbase": 105.9,
+    "curb_weight": 3243, "cargo_volume": 27.9, "cargo_volume_seats_down": 65.9,
+    "passenger_volume": 94.5, "ground_clearance": 7.2
+  },
+  {
+    "year": 2024, "make": "Toyota", "model": "Corolla",
+    "length": 182.5, "width": 70.1, "height": 56.5, "wheelbase": 103.9,
+    "curb_weight": 3060, "cargo_volume": 17.8, "cargo_volume_seats_down": null,
+    "passenger_volume": 88.6, "ground_clearance": 5.3
+  },
+  {
+    "year": 2025, "make": "Toyota", "model": "Corolla",
+    "length": 182.5, "width": 70.1, "height": 56.5, "wheelbase": 103.9,
+    "curb_weight": 3060, "cargo_volume": 17.8, "cargo_volume_seats_down": null,
+    "passenger_volume": 88.6, "ground_clearance": 5.3
+  },
+  {
+    "year": 2024, "make": "Honda", "model": "Civic",
+    "length": 180.9, "width": 70.9, "height": 55.7, "wheelbase": 107.7,
+    "curb_weight": 3104, "cargo_volume": 24.5, "cargo_volume_seats_down": 46.2,
+    "passenger_volume": 97.0, "ground_clearance": 5.1
+  },
+  {
+    "year": 2025, "make": "Honda", "model": "Civic",
+    "length": 180.9, "width": 70.9, "height": 55.7, "wheelbase": 107.7,
+    "curb_weight": 3104, "cargo_volume": 24.5, "cargo_volume_seats_down": 46.2,
+    "passenger_volume": 97.0, "ground_clearance": 5.1
+  },
+  {
+    "year": 2024, "make": "Mazda", "model": "3",
+    "length": 180.3, "width": 70.7, "height": 56.9, "wheelbase": 107.3,
+    "curb_weight": 3124, "cargo_volume": 20.1, "cargo_volume_seats_down": 47.1,
+    "passenger_volume": 88.4, "ground_clearance": 5.5
+  },
+  {
+    "year": 2025, "make": "Mazda", "model": "3",
+    "length": 180.3, "width": 70.7, "height": 56.9, "wheelbase": 107.3,
+    "curb_weight": 3124, "cargo_volume": 20.1, "cargo_volume_seats_down": 47.1,
+    "passenger_volume": 88.4, "ground_clearance": 5.5
+  },
+  {
+    "year": 2024, "make": "Volkswagen", "model": "Golf",
+    "length": 168.0, "width": 70.4, "height": 58.5, "wheelbase": 103.6,
+    "curb_weight": 3075, "cargo_volume": 19.9, "cargo_volume_seats_down": 52.7,
+    "passenger_volume": 91.0, "ground_clearance": 5.4
+  },
+  {
+    "year": 2025, "make": "Volkswagen", "model": "Golf",
+    "length": 168.0, "width": 70.4, "height": 58.5, "wheelbase": 103.6,
+    "curb_weight": 3075, "cargo_volume": 19.9, "cargo_volume_seats_down": 52.7,
+    "passenger_volume": 91.0, "ground_clearance": 5.4
+  },
+  {
+    "year": 2024, "make": "Volkswagen", "model": "GTI",
+    "length": 168.8, "width": 70.4, "height": 57.1, "wheelbase": 103.6,
+    "curb_weight": 3186, "cargo_volume": 19.9, "cargo_volume_seats_down": 52.7,
+    "passenger_volume": 91.0, "ground_clearance": 5.4
+  },
+  {
+    "year": 2025, "make": "Volkswagen", "model": "GTI",
+    "length": 168.8, "width": 70.4, "height": 57.1, "wheelbase": 103.6,
+    "curb_weight": 3186, "cargo_volume": 19.9, "cargo_volume_seats_down": 52.7,
+    "passenger_volume": 91.0, "ground_clearance": 5.4
+  },
+  {
+    "year": 2024, "make": "Hyundai", "model": "Elantra",
+    "length": 184.1, "width": 71.9, "height": 55.7, "wheelbase": 107.1,
+    "curb_weight": 2932, "cargo_volume": 14.2, "cargo_volume_seats_down": null,
+    "passenger_volume": 99.4, "ground_clearance": 5.3
+  },
+  {
+    "year": 2025, "make": "Hyundai", "model": "Elantra",
+    "length": 184.1, "width": 71.9, "height": 55.7, "wheelbase": 107.1,
+    "curb_weight": 2932, "cargo_volume": 14.2, "cargo_volume_seats_down": null,
+    "passenger_volume": 99.4, "ground_clearance": 5.3
+  },
+  {
+    "year": 2024, "make": "Kia", "model": "Forte",
+    "length": 182.7, "width": 70.9, "height": 55.9, "wheelbase": 106.3,
+    "curb_weight": 2922, "cargo_volume": 15.3, "cargo_volume_seats_down": null,
+    "passenger_volume": 96.0, "ground_clearance": 5.3
+  },
+  {
+    "year": 2025, "make": "Kia", "model": "Forte",
+    "length": 182.7, "width": 70.9, "height": 55.9, "wheelbase": 106.3,
+    "curb_weight": 2922, "cargo_volume": 15.3, "cargo_volume_seats_down": null,
+    "passenger_volume": 96.0, "ground_clearance": 5.3
+  },
+  {
+    "year": 2024, "make": "Subaru", "model": "Impreza",
+    "length": 175.6, "width": 69.9, "height": 57.1, "wheelbase": 105.1,
+    "curb_weight": 3186, "cargo_volume": 20.8, "cargo_volume_seats_down": 55.3,
+    "passenger_volume": 100.0, "ground_clearance": 5.3
+  },
+  {
+    "year": 2025, "make": "Subaru", "model": "Impreza",
+    "length": 175.6, "width": 69.9, "height": 57.1, "wheelbase": 105.1,
+    "curb_weight": 3186, "cargo_volume": 20.8, "cargo_volume_seats_down": 55.3,
+    "passenger_volume": 100.0, "ground_clearance": 5.3
+  }
+]

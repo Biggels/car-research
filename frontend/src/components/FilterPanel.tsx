@@ -18,14 +18,14 @@ export function FilterPanel({ ranges, filters, onFiltersChange }: FilterPanelPro
       <div>
         <Label>Year</Label>
         <Select
-          value={filters.year?.toString() ?? ''}
-          onValueChange={(v) => onFiltersChange({ ...filters, year: v ? Number(v) : undefined })}
+          value={filters.year?.toString() ?? 'all'}
+          onValueChange={(v) => onFiltersChange({ ...filters, year: v !== 'all' ? Number(v) : undefined })}
         >
           <SelectTrigger>
             <SelectValue placeholder="All years" />
           </SelectTrigger>
           <SelectContent>
-            <SelectItem value="">All years</SelectItem>
+            <SelectItem value="all">All years</SelectItem>
             {ranges.years.map(year => (
               <SelectItem key={year} value={year.toString()}>{year}</SelectItem>
             ))}
@@ -36,14 +36,14 @@ export function FilterPanel({ ranges, filters, onFiltersChange }: FilterPanelPro
       <div>
         <Label>Make</Label>
         <Select
-          value={filters.make ?? ''}
-          onValueChange={(v) => onFiltersChange({ ...filters, make: v || undefined })}
+          value={filters.make ?? 'all'}
+          onValueChange={(v) => onFiltersChange({ ...filters, make: v !== 'all' ? v : undefined })}
         >
           <SelectTrigger>
             <SelectValue placeholder="All makes" />
           </SelectTrigger>
           <SelectContent>
-            <SelectItem value="">All makes</SelectItem>
+            <SelectItem value="all">All makes</SelectItem>
             {ranges.makes.map(make => (
               <SelectItem key={make} value={make}>{make}</SelectItem>
             ))}
@@ -90,14 +90,14 @@ export function FilterPanel({ ranges, filters, onFiltersChange }: FilterPanelPro
       <div>
         <Label>Min Safety Rating</Label>
         <Select
-          value={filters.nhtsa_overall_gte?.toString() ?? ''}
-          onValueChange={(v) => onFiltersChange({ ...filters, nhtsa_overall_gte: v ? Number(v) : undefined })}
+          value={filters.nhtsa_overall_gte?.toString() ?? 'all'}
+          onValueChange={(v) => onFiltersChange({ ...filters, nhtsa_overall_gte: v !== 'all' ? Number(v) : undefined })}
         >
           <SelectTrigger>
             <SelectValue placeholder="Any rating" />
           </SelectTrigger>
           <SelectContent>
-            <SelectItem value="">Any rating</SelectItem>
+            <SelectItem value="all">Any rating</SelectItem>
             {[5, 4, 3].map(rating => (
               <SelectItem key={rating} value={rating.toString()}>{rating}+ stars</SelectItem>
             ))}

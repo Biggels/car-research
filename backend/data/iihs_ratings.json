@@ -4,11 +4,13 @@
     "make": "Toyota",
     "model": "RAV4",
     "overall_rating": "Good",
-    "driver_front": "Good",
-    "passenger_front": "Good",
-    "side_impact": "Good",
-    "roof_strength": "Good",
-    "head_restraints": "Good",
+    "top_safety_pick": "TSP+"
+  },
+  {
+    "year": 2025,
+    "make": "Toyota",
+    "model": "RAV4",
+    "overall_rating": "Good",
     "top_safety_pick": "TSP+"
   },
   {
@@ -16,11 +18,13 @@
     "make": "Honda",
     "model": "CR-V",
     "overall_rating": "Good",
-    "driver_front": "Good",
-    "passenger_front": "Good",
-    "side_impact": "Good",
-    "roof_strength": "Good",
-    "head_restraints": "Good",
+    "top_safety_pick": "TSP+"
+  },
+  {
+    "year": 2025,
+    "make": "Honda",
+    "model": "CR-V",
+    "overall_rating": "Good",
     "top_safety_pick": "TSP+"
   },
   {
@@ -28,11 +32,27 @@
     "make": "Mazda",
     "model": "CX-5",
     "overall_rating": "Good",
-    "driver_front": "Good",
-    "passenger_front": "Good",
-    "side_impact": "Good",
-    "roof_strength": "Good",
-    "head_restraints": "Good",
+    "top_safety_pick": "TSP+"
+  },
+  {
+    "year": 2025,
+    "make": "Mazda",
+    "model": "CX-5",
+    "overall_rating": "Good",
+    "top_safety_pick": "TSP+"
+  },
+  {
+    "year": 2024,
+    "make": "Mazda",
+    "model": "CX-30",
+    "overall_rating": "Good",
+    "top_safety_pick": "TSP+"
+  },
+  {
+    "year": 2025,
+    "make": "Mazda",
+    "model": "CX-30",
+    "overall_rating": "Good",
     "top_safety_pick": "TSP+"
   },
   {
@@ -40,11 +60,27 @@
     "make": "Subaru",
     "model": "Forester",
     "overall_rating": "Good",
-    "driver_front": "Good",
-    "passenger_front": "Good",
-    "side_impact": "Good",
-    "roof_strength": "Good",
-    "head_restraints": "Good",
+    "top_safety_pick": "TSP+"
+  },
+  {
+    "year": 2025,
+    "make": "Subaru",
+    "model": "Forester",
+    "overall_rating": "Good",
+    "top_safety_pick": "TSP+"
+  },
+  {
+    "year": 2024,
+    "make": "Subaru",
+    "model": "Crosstrek",
+    "overall_rating": "Good",
+    "top_safety_pick": "TSP+"
+  },
+  {
+    "year": 2025,
+    "make": "Subaru",
+    "model": "Crosstrek",
+    "overall_rating": "Good",
     "top_safety_pick": "TSP+"
   },
   {
@@ -52,11 +88,279 @@
     "make": "Hyundai",
     "model": "Tucson",
     "overall_rating": "Good",
-    "driver_front": "Good",
-    "passenger_front": "Good",
-    "side_impact": "Good",
-    "roof_strength": "Good",
-    "head_restraints": "Good",
+    "top_safety_pick": "TSP+"
+  },
+  {
+    "year": 2025,
+    "make": "Hyundai",
+    "model": "Tucson",
+    "overall_rating": "Good",
+    "top_safety_pick": "TSP+"
+  },
+  {
+    "year": 2024,
+    "make": "Hyundai",
+    "model": "Kona",
+    "overall_rating": "Good",
+    "top_safety_pick": "TSP+"
+  },
+  {
+    "year": 2025,
+    "make": "Hyundai",
+    "model": "Kona",
+    "overall_rating": "Good",
+    "top_safety_pick": "TSP+"
+  },
+  {
+    "year": 2024,
+    "make": "Kia",
+    "model": "Sportage",
+    "overall_rating": "Good",
+    "top_safety_pick": "TSP+"
+  },
+  {
+    "year": 2025,
+    "make": "Kia",
+    "model": "Sportage",
+    "overall_rating": "Good",
+    "top_safety_pick": "TSP+"
+  },
+  {
+    "year": 2024,
+    "make": "Kia",
+    "model": "Seltos",
+    "overall_rating": "Good",
+    "top_safety_pick": "TSP"
+  },
+  {
+    "year": 2025,
+    "make": "Kia",
+    "model": "Seltos",
+    "overall_rating": "Good",
+    "top_safety_pick": "TSP"
+  },
+  {
+    "year": 2024,
+    "make": "Ford",
+    "model": "Escape",
+    "overall_rating": "Good",
+    "top_safety_pick": null
+  },
+  {
+    "year": 2025,
+    "make": "Ford",
+    "model": "Escape",
+    "overall_rating": "Good",
+    "top_safety_pick": null
+  },
+  {
+    "year": 2024,
+    "make": "Ford",
+    "model": "Bronco Sport",
+    "overall_rating": "Good",
+    "top_safety_pick": "TSP"
+  },
+  {
+    "year": 2025,
+    "make": "Ford",
+    "model": "Bronco Sport",
+    "overall_rating": "Good",
+    "top_safety_pick": "TSP"
+  },
+  {
+    "year": 2024,
+    "make": "Chevrolet",
+    "model": "Equinox",
+    "overall_rating": "Good",
+    "top_safety_pick": null
+  },
+  {
+    "year": 2025,
+    "make": "Chevrolet",
+    "model": "Equinox",
+    "overall_rating": "Good",
+    "top_safety_pick": null
+  },
+  {
+    "year": 2024,
+    "make": "Chevrolet",
+    "model": "Trax",
+    "overall_rating": "Acceptable",
+    "top_safety_pick": null
+  },
+  {
+    "year": 2025,
+    "make": "Chevrolet",
+    "model": "Trax",
+    "overall_rating": "Acceptable",
+    "top_safety_pick": null
+  },
+  {
+    "year": 2024,
+    "make": "Nissan",
+    "model": "Rogue",
+    "overall_rating": "Good",
+    "top_safety_pick": "TSP+"
+  },
+  {
+    "year": 2025,
+    "make": "Nissan",
+    "model": "Rogue",
+    "overall_rating": "Good",
+    "top_safety_pick": "TSP+"
+  },
+  {
+    "year": 2024,
+    "make": "Nissan",
+    "model": "Kicks",
+    "overall_rating": "Acceptable",
+    "top_safety_pick": null
+  },
+  {
+    "year": 2025,
+    "make": "Nissan",
+    "model": "Kicks",
+    "overall_rating": "Acceptable",
+    "top_safety_pick": null
+  },
+  {
+    "year": 2024,
+    "make": "Volkswagen",
+    "model": "Tiguan",
+    "overall_rating": "Good",
+    "top_safety_pick": "TSP"
+  },
+  {
+    "year": 2025,
+    "make": "Volkswagen",
+    "model": "Tiguan",
+    "overall_rating": "Good",
+    "top_safety_pick": "TSP"
+  },
+  {
+    "year": 2024,
+    "make": "Volkswagen",
+    "model": "Taos",
+    "overall_rating": "Good",
+    "top_safety_pick": null
+  },
+  {
+    "year": 2025,
+    "make": "Volkswagen",
+    "model": "Taos",
+    "overall_rating": "Good",
+    "top_safety_pick": null
+  },
+  {
+    "year": 2024,
+    "make": "Toyota",
+    "model": "Corolla",
+    "overall_rating": "Good",
+    "top_safety_pick": "TSP+"
+  },
+  {
+    "year": 2025,
+    "make": "Toyota",
+    "model": "Corolla",
+    "overall_rating": "Good",
+    "top_safety_pick": "TSP+"
+  },
+  {
+    "year": 2024,
+    "make": "Honda",
+    "model": "Civic",
+    "overall_rating": "Good",
+    "top_safety_pick": "TSP+"
+  },
+  {
+    "year": 2025,
+    "make": "Honda",
+    "model": "Civic",
+    "overall_rating": "Good",
+    "top_safety_pick": "TSP+"
+  },
+  {
+    "year": 2024,
+    "make": "Mazda",
+    "model": "Mazda3",
+    "overall_rating": "Good",
+    "top_safety_pick": "TSP+"
+  },
+  {
+    "year": 2025,
+    "make": "Mazda",
+    "model": "Mazda3",
+    "overall_rating": "Good",
+    "top_safety_pick": "TSP+"
+  },
+  {
+    "year": 2024,
+    "make": "Volkswagen",
+    "model": "Golf",
+    "overall_rating": "Good",
+    "top_safety_pick": null
+  },
+  {
+    "year": 2025,
+    "make": "Volkswagen",
+    "model": "Golf",
+    "overall_rating": "Good",
+    "top_safety_pick": null
+  },
+  {
+    "year": 2024,
+    "make": "Volkswagen",
+    "model": "GTI",
+    "overall_rating": "Good",
+    "top_safety_pick": null
+  },
+  {
+    "year": 2025,
+    "make": "Volkswagen",
+    "model": "GTI",
+    "overall_rating": "Good",
+    "top_safety_pick": null
+  },
+  {
+    "year": 2024,
+    "make": "Hyundai",
+    "model": "Elantra",
+    "overall_rating": "Good",
+    "top_safety_pick": "TSP+"
+  },
+  {
+    "year": 2025,
+    "make": "Hyundai",
+    "model": "Elantra",
+    "overall_rating": "Good",
+    "top_safety_pick": "TSP+"
+  },
+  {
+    "year": 2024,
+    "make": "Kia",
+    "model": "Forte",
+    "overall_rating": "Good",
+    "top_safety_pick": null
+  },
+  {
+    "year": 2025,
+    "make": "Kia",
+    "model": "Forte",
+    "overall_rating": "Good",
+    "top_safety_pick": null
+  },
+  {
+    "year": 2024,
+    "make": "Subaru",
+    "model": "Impreza",
+    "overall_rating": "Good",
+    "top_safety_pick": "TSP+"
+  },
+  {
+    "year": 2025,
+    "make": "Subaru",
+    "model": "Impreza",
+    "overall_rating": "Good",
     "top_safety_pick": "TSP+"
   }
 ]
